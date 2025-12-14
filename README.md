@@ -1,6 +1,6 @@
-My First Demo
+To Do List Demo
 
-Just a simple To Do List in order to practice my Tailwind CSS
+Just a simple demo in order to practice my Tailwind CSS
 
 Built with HTML, Tailwind CSS & vanilla JavaScript
 
